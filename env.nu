@@ -17,14 +17,14 @@ path add $"($env.HOME)/Library/Android/sdk/platform-tools"
 path add $"($env.HOME)/go/bin"
 
 # General
-$env.EDITOR = "zed"
+$env.EDITOR = "edit"
 $env.PAGER = "less"
 $env.LESS = "-F -M -K --wheel-lines=1"
 $env.LANG = "zh_CN.UTF-8"
 $env.LANGUAGE = "zh_CN.UTF-8:zh_TW.UTF-8:en_US.UTF-8"
 
 # SSH
-$env.SSH_SK_PROVIDER = "/usr/lib/ssh-keychain.dylib"
+$env.SSH_AUTH_SOCK = $"($env.HOME)/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh"
 
 # Homebrew
 $env.HOMEBREW_BAT = "1"

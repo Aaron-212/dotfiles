@@ -1,9 +1,8 @@
 [user]
-	name = Aaron Ruan
+	name = Aaron212
 	email = me@aaron212.com
-	signingKey = /Users/aaron212/.ssh/id_ecdsa_sk_rk_ssh.pub
+	signingkey = /Users/aaron212/.ssh/p384-main.pub
 	useConfigOnly = true
-
 [commit]
 	gpgsign = true
 
@@ -53,6 +52,9 @@
 
 [gpg]
 	format = ssh
+
+[gpg "ssh"]
+	program = /Users/aaron212/dotfiles/ssh-keygen-secretive
 
 [format]
 	signoff = true
